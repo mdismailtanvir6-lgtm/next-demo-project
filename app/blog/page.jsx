@@ -32,7 +32,7 @@ import BlogManager from "./component/BlogManager";
 // };
 
 // =========== main blog page component ========
-export const revalidate = 10; // প্রতি 10 সেকেন্ডে নতুন data fetch হবে
+export const revalidate = 0; // প্রতি 10 সেকেন্ডে নতুন data fetch হবে
 export default async function BlogPage() {
   const blogs = await getBlogs();
 
